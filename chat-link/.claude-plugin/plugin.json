@@ -1,0 +1,5 @@
+{
+  "name": "chat-link",
+  "version": "0.1.0",
+  "description": "Send a message from one Claude chat to another by a short name, and see a notice when one arrives."
+}

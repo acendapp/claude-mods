@@ -1,0 +1,9 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "anikwe.ai" },
+  "plugins": [
+    { "name": "chat-link", "source": "./chat-link", "description": "Send a message from one Claude chat to another by a short name." },
+    { "name": "model-saver", "source": "./model-saver", "description": "Answers short, simple prompts on a cheaper model." },
+    { "name": "dashboard", "source": "./dashboard", "description": "A pane beside the chat with your to-do list and the messages to answer." }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "dashboard",
+  "version": "0.1.0",
+  "description": "A pane beside the chat with your to-do list and the messages you still need to answer, read from two files in the project.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "todoFile": {
+      "type": "string",
+      "title": "To-do file",
+      "description": "A markdown checklist, relative to the project folder.",
+      "default": "TODO.md"
+    },
+    "inboxFile": {
+      "type": "string",
+      "title": "Messages file",
+      "description": "One message to answer per line or bullet, relative to the project folder.",
+      "default": "INBOX.md"
+    },
+    "openAtStart": {
+      "type": "boolean",
+      "title": "Open at session start",
+      "description": "Open the dashboard when a session starts, where there is room for it.",
+      "default": true
+    }
+  }
+}

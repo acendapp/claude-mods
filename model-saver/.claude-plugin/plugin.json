@@ -1,0 +1,26 @@
+{
+  "name": "model-saver",
+  "version": "0.1.0",
+  "description": "Answers short, simple prompts on a cheaper model and leaves the rest on the model you chose.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "cheapModel": {
+      "type": "string",
+      "title": "Cheap model",
+      "description": "The model easy prompts are sent to: an alias or a full model id.",
+      "default": "haiku"
+    },
+    "maxChars": {
+      "type": "number",
+      "title": "Longest easy prompt",
+      "description": "A prompt longer than this many characters always stays on your own model.",
+      "default": 200
+    },
+    "maxMessages": {
+      "type": "number",
+      "title": "Longest conversation to reroute",
+      "description": "Past this many messages in the conversation nothing is rerouted, since a model switch re-reads the whole conversation uncached. 0 means no limit.",
+      "default": 0
+    }
+  }
+}
